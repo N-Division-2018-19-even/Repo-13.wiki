@@ -21,3 +21,70 @@ DIY projects are basically some amazing projects where we convert unused old thi
 2. A faster rate of production.
 3. It is lower cost and it has better quality products.
 4. Their ability to sort and count goods of any shape and size mean they can easily fit into any production process and add significant benefits.
+
+## COMPONENTS AND SUBCOMPONENTS USED:
+sl.no|Electrical|Mechanical
+-|-|-
+Arduino nano | BreadBoard
+Color sensor | Synth speaker
+Servo motor
+Dc motor
+Battery
+Actuator
+Manipulating controller
+
+## DETAILS OF COMPONENTS AND SUBCOMPONENTS:
+1. Arduino:- 
+ Arduino is a micro-controller which is used to coordinate actuators using sensors and commands sent by the IDE. 
+ Arduino boards are able to read inputs.
+ Arduino nano is a micro controller which work on the principal of arduino.
+
+
+2. Colour sensor:
+It's uses a rgb sensor to test colores. 
+It also has fast white led to light the object in front of it.
+
+
+
+3. Servo motors:-
+Is a rotary activator or linear activator that allows for precise control of angular  or linear position , velocity & acceleration.
+It contains of a suitable motor coupled to a sensor for position feedback.
+
+
+4. Bread board:-
+
+It is a construction base for prototyping of electronics. 
+This makes it easy to use for creating temporary prototypes and experimenting with circuit design.
+
+
+5. Dc motor:-
+
+It is any class of rotary electrical angle that converts direct current into mechanical energy.
+It's work on  principal that when ever current carrying conducter is placed in a magnetic field it experience the mechanical force.
+
+
+6. Syth speaker:
+
+The synth speaker Bit amplifies your sonic explorations! It's a tiny speaker you can snap onto your circuit to translate electrical signals into audible sound.
+
+https://shop.littlebits.com/products/synth-speaker
+
+7. Battery:
+
+It is a device in which chemical energy into electrical energy as source of power.
+
+8. Manipulator controller:-
+
+It is a type of actuator.
+It is a set of links connected by joints .
+It performs several tasks such as picking and placing objects.
+
+9. Actuators- 
+
+It is responsible for Movement and controlling mechanical parts 
+Operated by a source of energy , typically electric current/hydraulic fluid pressure and converts that energy into motion.
+
+10. Remote ir trigger- 
+
+It is used in remote control detection .The theory is that remote trigger sends out infrared  light 
+The receiver recieves it and output is taken
