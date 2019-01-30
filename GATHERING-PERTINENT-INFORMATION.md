@@ -39,6 +39,8 @@ Manipulating controller
  Arduino boards are able to read inputs.
  Arduino nano is a micro controller which work on the principal of arduino.
 
+ ![](https://user-images.githubusercontent.com/46934964/51996960-d0bd1080-24db-11e9-8c11-3f6c7ebe90b7.jpg)
+
 
 2. Colour sensor:
 It's uses a rgb sensor to test colores. 
