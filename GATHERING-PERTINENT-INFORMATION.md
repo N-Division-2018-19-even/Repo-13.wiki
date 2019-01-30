@@ -25,13 +25,13 @@ DIY projects are basically some amazing projects where we convert unused old thi
 ## COMPONENTS AND SUBCOMPONENTS USED:
 sl.no|Electrical|Mechanical
 -|-|-
-Arduino nano | BreadBoard
-Color sensor | Synth speaker
-Servo motor
-Dc motor
-Battery
-Actuator
-Manipulating controller
+1|Arduino nano | BreadBoard
+2|Color sensor | Synth speaker
+3|Servo motor
+4|Dc motor
+5|Battery
+6|Actuator
+7|Manipulating controller
 
 ## DETAILS OF COMPONENTS AND SUBCOMPONENTS:
 1. Arduino:- 
@@ -46,17 +46,22 @@ Manipulating controller
 It's uses a rgb sensor to test colores. 
 It also has fast white led to light the object in front of it.
 
+![](https://user-images.githubusercontent.com/46934964/51997140-2db8c680-24dc-11e9-8df4-81af65630229.jpg)
+
 
 
 3. Servo motors:-
 Is a rotary activator or linear activator that allows for precise control of angular  or linear position , velocity & acceleration.
 It contains of a suitable motor coupled to a sensor for position feedback.
 
+![](https://user-images.githubusercontent.com/46934964/51997210-4fb24900-24dc-11e9-845a-dce474c476fb.jpg)
 
 4. Bread board:-
 
 It is a construction base for prototyping of electronics. 
 This makes it easy to use for creating temporary prototypes and experimenting with circuit design.
+
+![](https://user-images.githubusercontent.com/46934964/51997181-41fcc380-24dc-11e9-8b37-284e08796630.jpg)
 
 
 5. Dc motor:-
@@ -64,16 +69,19 @@ This makes it easy to use for creating temporary prototypes and experimenting wi
 It is any class of rotary electrical angle that converts direct current into mechanical energy.
 It's work on  principal that when ever current carrying conducter is placed in a magnetic field it experience the mechanical force.
 
+![](https://user-images.githubusercontent.com/46934964/51997193-488b3b00-24dc-11e9-9e1d-a6f39ee8c889.jpeg)
 
 6. Syth speaker:
 
 The synth speaker Bit amplifies your sonic explorations! It's a tiny speaker you can snap onto your circuit to translate electrical signals into audible sound.
 
-https://shop.littlebits.com/products/synth-speaker
+![](https://user-images.githubusercontent.com/46934964/51997239-5c36a180-24dc-11e9-817f-70681afd7ec8.png)
 
 7. Battery:
 
 It is a device in which chemical energy into electrical energy as source of power.
+
+![](https://user-images.githubusercontent.com/46934964/51997246-5e98fb80-24dc-11e9-9d2a-98107e739e8a.jpg)
 
 8. Manipulator controller:-
 
@@ -81,12 +89,17 @@ It is a type of actuator.
 It is a set of links connected by joints .
 It performs several tasks such as picking and placing objects.
 
+![](https://user-images.githubusercontent.com/46934964/51997226-5640c080-24dc-11e9-8816-65575d0da341.png)
+
 9. Actuators- 
 
 It is responsible for Movement and controlling mechanical parts 
 Operated by a source of energy , typically electric current/hydraulic fluid pressure and converts that energy into motion.
 
+![](https://user-images.githubusercontent.com/46934964/51997210-4fb24900-24dc-11e9-845a-dce474c476fb.jpg)
+
 10. Remote ir trigger- 
 
 It is used in remote control detection .The theory is that remote trigger sends out infrared  light 
 The receiver recieves it and output is taken
+
