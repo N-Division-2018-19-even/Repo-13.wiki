@@ -115,3 +115,4 @@ The receiver recieves it and output is taken
 * https://en.m.wikipedia.org/wiki/Color_sorter
 * https://youtu.be/hPCc3_tRJQc
 * https://youtu.be/w8j7vk2K2L0
+## Related images:
