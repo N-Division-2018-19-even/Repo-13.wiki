@@ -17,7 +17,7 @@ DIY projects are basically some amazing projects where we convert unused old thi
 5. Shape sorting-https://youtu.be/F_4-iwNcRfU
 
 ## ADVANTAGES OF SORTING MACHINE:-
-1. It increases the safety for employees.
+1. It increases the safety for employee.
 2. A faster rate of production.
 3. It is lower cost and it has better quality products.
 4. Their ability to sort and count goods of any shape and size mean they can easily fit into any production process and add significant benefits.
