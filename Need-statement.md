@@ -30,5 +30,10 @@ Slno|Questions such as|This question helps the designer to
 # SOME OF THE OBSERVATIONS FROM THE LITERATURE SURVEY
 SL NO|OBSERVATION FROM SURVEY|REQUIREMENTS
 -|-|-
-1|Weight and the size of the machine based on the the fact|
-
+1|Weight and the size of the machine based on the the fact that it should be portable|The machine weight should not exceed 5Kg
+2|The machine should be available for all groups considering every person use it|Must be suitable for age group 8 to 80
+3|Based on the price for the alternative products in the market and the feature available|Cost of the machine should be witihn the range of 3000 to 4000 rupees
+4|Based on the place and frequency of use of the machine|The machine should sort atlest three color at a time
+5|Considering the functions of portablity|The machine should have dimentios 16*16*16
+6|Considering the interaction of the machine with the user|The machine should be completely automatic
+7|Based on the amount of materials should be sorted|The machine must sort the materials within an given time
