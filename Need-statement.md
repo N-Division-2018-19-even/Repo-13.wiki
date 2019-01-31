@@ -26,3 +26,9 @@ Slno|Questions such as|This question helps the designer to
 13|What will the machine display after the sorting process?|Establish functions
 14|Where should be the sorted materials be collected from and stored in?|Establish functions
 15|Whether the user get the notification when the sorting has completed?|Establish functions
+
+# SOME OF THE OBSERVATIONS FROM THE LITERATURE SURVEY
+SL NO|OBSERVATION FROM SURVEY|REQUIREMENTS
+-|-|-
+1|Weight and the size of the machine based on the the fact|
+
