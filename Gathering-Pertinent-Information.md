@@ -34,7 +34,7 @@ sl.no|Electrical|Mechanical
 7|Manipulating controller
 
 ## DETAILS OF COMPONENTS AND SUBCOMPONENTS:
-1. Arduino:- 
+1. **Arduino**:- 
  Arduino is a micro-controller which is used to coordinate actuators using sensors and commands sent by the IDE. 
  Arduino boards are able to read inputs.
  Arduino nano is a micro controller which work on the principal of arduino.
@@ -42,7 +42,7 @@ sl.no|Electrical|Mechanical
  ![](https://user-images.githubusercontent.com/46934964/51996960-d0bd1080-24db-11e9-8c11-3f6c7ebe90b7.jpg)
 
 
-2. Colour sensor:
+2. **Colour sensor**:
 It's uses a rgb sensor to test colores. 
 It also has fast white led to light the object in front of it.
 
@@ -50,13 +50,13 @@ It also has fast white led to light the object in front of it.
 
 
 
-3. Servo motors:-
+3. **Servo motors**:-
 Is a rotary activator or linear activator that allows for precise control of angular  or linear position , velocity & acceleration.
 It contains of a suitable motor coupled to a sensor for position feedback.
 
 ![](https://user-images.githubusercontent.com/46934964/51997210-4fb24900-24dc-11e9-845a-dce474c476fb.jpg)
 
-4. Bread board:-
+4. **Bread board**:-
 
 It is a construction base for prototyping of electronics. 
 This makes it easy to use for creating temporary prototypes and experimenting with circuit design.
@@ -64,26 +64,26 @@ This makes it easy to use for creating temporary prototypes and experimenting wi
 ![](https://user-images.githubusercontent.com/46934964/51997181-41fcc380-24dc-11e9-8b37-284e08796630.jpg)
 
 
-5. Dc motor:-
+5.** Dc motor**:-
 
 It is any class of rotary electrical angle that converts direct current into mechanical energy.
 It's work on  principal that when ever current carrying conducter is placed in a magnetic field it experience the mechanical force.
 
 ![](https://user-images.githubusercontent.com/46934964/51997193-488b3b00-24dc-11e9-9e1d-a6f39ee8c889.jpeg)
 
-6. Syth speaker:
+6. **Syth speaker**:
 
 The synth speaker Bit amplifies your sonic explorations! It's a tiny speaker you can snap onto your circuit to translate electrical signals into audible sound.
 
 ![](https://user-images.githubusercontent.com/46934964/51997239-5c36a180-24dc-11e9-817f-70681afd7ec8.png)
 
-7. Battery:
+7. **Battery**:
 
 It is a device in which chemical energy into electrical energy as source of power.
 
 ![](https://user-images.githubusercontent.com/46934964/51997246-5e98fb80-24dc-11e9-9d2a-98107e739e8a.jpg)
 
-8. Manipulator controller:-
+8. **Manipulator controller**:-
 
 It is a type of actuator.
 It is a set of links connected by joints .
@@ -91,17 +91,13 @@ It performs several tasks such as picking and placing objects.
 
 ![](https://user-images.githubusercontent.com/46934964/51997226-5640c080-24dc-11e9-8816-65575d0da341.png)
 
-9. Actuators- 
+9. **Actuators**- 
 
 It is responsible for Movement and controlling mechanical parts 
 Operated by a source of energy , typically electric current/hydraulic fluid pressure and converts that energy into motion.
 
 ![](https://user-images.githubusercontent.com/46934964/51997210-4fb24900-24dc-11e9-845a-dce474c476fb.jpg)
 
-10. Remote ir trigger- 
-
-It is used in remote control detection .The theory is that remote trigger sends out infrared  light 
-The receiver recieves it and output is taken
 
 ## References
 * https://howtomechatronics.com/projects/arduino-color-sorter-project/
@@ -116,15 +112,16 @@ The receiver recieves it and output is taken
 * https://youtu.be/hPCc3_tRJQc
 * https://youtu.be/w8j7vk2K2L0
 ## Related images:
-1. ![th 6](https://user-images.githubusercontent.com/46948921/52049519-13322c00-2574-11e9-89eb-991e25924763.jpg)
+1. **gain sorting machine**:-
+ ![th 6](https://user-images.githubusercontent.com/46948921/52049519-13322c00-2574-11e9-89eb-991e25924763.jpg)
 
-2. ![th](https://user-images.githubusercontent.com/46948921/52049520-13cac280-2574-11e9-846e-c030e8d5caba.jpg)
+2.  **coin sorting machine**- ![th](https://user-images.githubusercontent.com/46948921/52049520-13cac280-2574-11e9-846e-c030e8d5caba.jpg)
 
-3. ![maxresdefault](https://user-images.githubusercontent.com/46948921/52049521-13cac280-2574-11e9-9f3c-2d6fdd926881.jpg)
+3. **marble sorting machine**-![maxresdefault](https://user-images.githubusercontent.com/46948921/52049521-13cac280-2574-11e9-9f3c-2d6fdd926881.jpg)
 
-4. ![skittles-sorting-machine-based-on-a-basic-stamp-2_2](https://user-images.githubusercontent.com/46948921/52049523-13cac280-2574-11e9-95bc-0872461e4dd0.jpg)
+4. **gems sorting machine**- ![skittles-sorting-machine-based-on-a-basic-stamp-2_2](https://user-images.githubusercontent.com/46948921/52049523-13cac280-2574-11e9-95bc-0872461e4dd0.jpg)
 
-5. ![th 1](https://user-images.githubusercontent.com/46948921/52049524-14635900-2574-11e9-80fd-fcdc35fc76f5.jpg)
+5. **coin sorting machine**- ![th 1](https://user-images.githubusercontent.com/46948921/52049524-14635900-2574-11e9-80fd-fcdc35fc76f5.jpg)
 
-6. ![th 2](https://user-images.githubusercontent.com/46948921/52049525-14635900-2574-11e9-9057-cccf60ff74cf.jpg)
+6. **color sorting machine**- ![th 2](https://user-images.githubusercontent.com/46948921/52049525-14635900-2574-11e9-9057-cccf60ff74cf.jpg)
 
