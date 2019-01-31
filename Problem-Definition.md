@@ -1,5 +1,4 @@
-# COLOR SORTING MACHINE 
-## PREFACE:
+# PROBLEM DEFINATION
 ##  Designers:-
 1) Venkatesh(1408)
 2) Shreyas(1470)
