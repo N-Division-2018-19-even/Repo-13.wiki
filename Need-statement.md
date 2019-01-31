@@ -24,4 +24,5 @@ Slno|Questions such as|This question helps the designer to
 11|How should the machine interact with the user?|Establish functions
 12|What advantages will the user be able to attain/get by the machine|Establish functions
 13|What will the machine display after the sorting process?|Establish functions
-14|
+14|Where should be the sorted materials be collected from and stored in?|Establish functions
+15|Whether the user get the notification when the sorting has completed?|Establish functions
