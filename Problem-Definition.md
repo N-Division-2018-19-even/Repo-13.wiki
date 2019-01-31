@@ -8,23 +8,23 @@
 ###  Client:-
 Madhu Asundi
 
-Slno|Questions such as|This question helps the designer to
--|-|-
-1|How will the sorter be used for?|Establish client's objectives
-2|What age group be machine should be targeted for?|Establish client's objectives
-3|Where all the device can be used?|Establish client's objectives
-4|How much will the sorting machine cost?|Establish client's objectives
-5|What should be the dimentions of the machine?|Identify constraints
-6|What shape/size/color should the machine sort?|Identify constraints
-7|How many color must it sort at once?|Identify constraints
-8|What must be the weight of the machine?|Identify constraints
-9|Should machine be semi automatic or completely automatic?|Identify constraints
-10|How many hours should the machine work for at a stretch?|Identify constraints
-11|How should the machine interact with the user?|Establish functions
+Slno|Questions such as|answers|This question helps the designer to
+-|-|-|-
+1|How will the sorter be used for?|color sorting|Establish client's objectives
+2|What age group be machine should be targeted for?|From 6-80 years|Establish client's objectives
+3|Where all the device can be used?|Industries & shops|Establish client's objectives
+4|How much will the sorting machine cost?|Rs-4000| Establish client's objectives
+5|What should be the dimensions of the machine?|-|Identify constraints
+6|What shape/size/color should the machine sort?|The machine should sort 3-4 different kinds of colors of the marbles|Identify constraints
+7|How many color must it sort at once?|3-4|Identify constraints
+8|What must be the weight of the machine?|5kg|Identify constraints
+9|Should machine be semi automatic or completely automatic?|fully automatic|Identify constraints
+10|How many hours should the machine work for at a stretch?| 3 hours|Identify constraints
+11|How should the machine interact with the user?|-|Establish functions
 12|What advantages will the user be able to attain/get by the machine|Establish functions
-13|What will the machine display after the sorting process?|Establish functions
-14|Where should be the sorted materials be collected from and stored in?|Establish functions
-15|Whether the user get the notification when the sorting has completed?|Establish functions
+13|What will the machine display after the sorting process?|It notifies the user|  Establish functions
+14|Where should be the sorted materials be collected from and stored in?|In a separate box|Establish functions
+15|Whether the user get the notification when the sorting has completed?|Yes|Establish functions
 
 # SOME OF THE OBSERVATIONS FROM THE LITERATURE SURVEY
 SL NO|OBSERVATION FROM SURVEY|REQUIREMENTS
