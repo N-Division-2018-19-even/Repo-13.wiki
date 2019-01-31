@@ -103,3 +103,9 @@ Operated by a source of energy , typically electric current/hydraulic fluid pres
 It is used in remote control detection .The theory is that remote trigger sends out infrared  light 
 The receiver recieves it and output is taken
 
+## References
+* https://howtomechatronics.com/projects/arduino-color-sorter-project/
+* https://www.eeweb.com/featured-projects/arduino-color-sorter-project
+* https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
+* https://youtu.be/pEQDG7iNwKY
+* https://youtu.be/_55RwLG7kF0
