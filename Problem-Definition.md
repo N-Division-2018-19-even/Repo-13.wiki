@@ -27,12 +27,11 @@ Slno|Questions such as|answers|This question helps the designer to
 # SOME OF THE OBSERVATIONS FROM THE LITERATURE SURVEY
 SL NO|OBSERVATION FROM SURVEY|REQUIREMENTS
 -|-|-
-1|Weight and the size of the machine based on the the fact that it should be portable|The machine weight should not exceed 5Kg and can have maximum dimensions of 16X16X16.
+1|Weight and the size of the machine based on the the fact that it should be portable|The machine weight should not exceed 5Kg.
 2|Considering that The machine should be available for all age groups|Must be made suitable for age group between 6 to 80.
 3|Based on the price for the alternate products available in the market and the feature's available|Cost of the machine should not exceed 4000 rupees.
 4|Based on the place and frequency and time of use of the machine|The machine should sort at least three colors at a time
-5|Considering the function of portability|The machine should have dimensions 16*16*16 and weight less than 5 kgs. 
-6|Considering the interaction of the machine with the user|The machine should be completely automatic
+5|Considering the interaction of the machine with the user|The machine should be completely automatic
 
 ## 1.1- OBJECTIVES:
 1. The machine should be portable.
@@ -71,5 +70,5 @@ Design a user friendly sorting machine which is time efficient,portable,affordab
 3. Indication of the completion of the process with sound.
 
 ## PROBLEM DEFINITION VERSION 1.3:
-Design a user friendly sorting machine which is usable for people of all age groups working in a factory or a shop. The maximum dimensions should not exceed 16 x 16 x 16, The machine should be able to sort at least 3 colors at once and should display the count of number of materials sorted. The machine must be able to store the Marbles at proper given positions and also the machine must do the sorting process at least for 3 hours at a stretch and the process must be completely automatic, Their should be an indication after the completion of the process with a beep sound. Weight of the machine should not exceed 5 kgs and the cost of the machine should be less than Rs 4000/-  
+Design a user friendly sorting machine which is usable for people of all age groups working in a factory or a shop. The maximum dimensions should not exceed 16 x 16 x 16 so that the machine can be Portable, The machine should be able to sort at least 3 colors at once and should display the count of number of materials sorted. The machine must be able to store the Marbles at proper given positions and also the machine must do the sorting process at least for 3 hours at a stretch and the process must be completely automatic, Their should be an indication after the completion of the process with a beep sound. Weight of the machine should not exceed 5 kgs and the cost of the machine should be less than Rs 4000/-  
 
