@@ -53,4 +53,25 @@ Time|1|1|0|***|2
 2. Time
 3. Portability.
 4. Cost efficiency.
-## VERSION 1.1 PROBLEM DEFINITION(Based on objective):
+## PROBLEM DEFINITION(Based on objective)VERSION 1.1:
+Design a user friendly sorting machine which is time efficient,portable,affordable and also usable for people of all age groups working in a cargo warehouse of a factory
+
+## IDENTIFY CONSTRAINTS 
+1. Maximum dimensions should be 16 x 16 x 16
+2. Weight must not exceed 5 kg.
+3. Should sort at least 3 colors at once.
+4. Machine should work for at least 3 hours at a stretch.
+5. Cost of the machine should not exceed Rs 4000/- .
+
+
+## PROBLEM DEFINITION VERSION 1.2:
+Design a user friendly sorting machine which is time efficient,portable,affordable and also usable for people of all age groups working in a cargo warehouse of a factory.The maximum dimensions must be less than 16 x 16 x 16, It should be able to sort at least 3 colors at once and must weigh less than 5 kg and also the machine should work at least for 3 hours at a stretch. Cost of the machine should not exceed Rs 4000/- .     
+
+## ESTABLISHING FUNCTIONS:
+1. Display of the count of the no of marbles Sorted.
+2. Collection and storage of marbles. 
+3. Indication of the completion of the process with sound.
+
+## PROBLEM DEFINITION VERSION 1.3:
+Design a user friendly sorting machine which is usable for people of all age groups working in a factory or a shop. The maximum dimensions should not exceed 16 x 16 x 16, The machine should be able to sort at least 3 colors at once and should display the count of number of materials sorted. The machine must be able to store the Marbles at proper given positions and also the machine must do the sorting process at least for 3 hours at a stretch, Their should be an indication after the completion of the process with a beep sound. Weight of the machine should not exceed 5 kgs and the cost of the machine should be less than Rs 4000/-  
+
