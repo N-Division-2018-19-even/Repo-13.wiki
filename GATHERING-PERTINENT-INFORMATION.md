@@ -109,3 +109,9 @@ The receiver recieves it and output is taken
 * https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
 * https://youtu.be/pEQDG7iNwKY
 * https://youtu.be/_55RwLG7kF0
+* https://www.instructables.com/howto/Sorting+machine/
+* https://www.instructables.com/howto/Sorting+machine/
+* https://youtu.be/DJilHknCstA
+* https://en.m.wikipedia.org/wiki/Color_sorter
+* https://youtu.be/hPCc3_tRJQc
+* https://youtu.be/w8j7vk2K2L0
