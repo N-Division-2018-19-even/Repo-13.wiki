@@ -116,3 +116,15 @@ The receiver recieves it and output is taken
 * https://youtu.be/hPCc3_tRJQc
 * https://youtu.be/w8j7vk2K2L0
 ## Related images:
+1. ![th 6](https://user-images.githubusercontent.com/46948921/52049519-13322c00-2574-11e9-89eb-991e25924763.jpg)
+
+2. ![th](https://user-images.githubusercontent.com/46948921/52049520-13cac280-2574-11e9-846e-c030e8d5caba.jpg)
+
+3. ![maxresdefault](https://user-images.githubusercontent.com/46948921/52049521-13cac280-2574-11e9-9f3c-2d6fdd926881.jpg)
+
+4. ![skittles-sorting-machine-based-on-a-basic-stamp-2_2](https://user-images.githubusercontent.com/46948921/52049523-13cac280-2574-11e9-95bc-0872461e4dd0.jpg)
+
+5. ![th 1](https://user-images.githubusercontent.com/46948921/52049524-14635900-2574-11e9-80fd-fcdc35fc76f5.jpg)
+
+6. ![th 2](https://user-images.githubusercontent.com/46948921/52049525-14635900-2574-11e9-9057-cccf60ff74cf.jpg)
+
