@@ -1,7 +1,6 @@
-# Problem definition
-## Need statement:-In a cargo warehouse there is a need of sorting different packages based on shape and colour.The warehouse manager is wishing to automate this process.
-
-###  Designers:-
+# COLOR SORTING MACHINE 
+## PREFACE:
+##  Designers:-
 1) Venkatesh(1408)
 2) Shreyas(1470)
 3) Praveen(1438)
@@ -37,3 +36,21 @@ SL NO|OBSERVATION FROM SURVEY|REQUIREMENTS
 5|Considering the functions of portablity|The machine should have dimentios 16*16*16
 6|Considering the interaction of the machine with the user|The machine should be completely automatic
 7|Based on the amount of materials should be sorted|The machine must sort the materials within an given time
+## 1.1- OBJECTIVES:
+1. The machine should be portable.
+2. Machine must be affordable(less initial cost, low maintenance).
+3. Machine must be time efficient.
+4. Machine must be user friendly. 
+## 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:
+Goals|Portability|Cost efficiency|User friendly|Time|Total
+-|-|-|-|-|-
+Portability|***|1|0|0|1
+Cost efficiency|0|***|0|0|0
+User friendly|1|1|***|1|3
+Time|1|1|0|***|2
+* Rank of objectives in decreasing order:- 
+1. User friendly.
+2. Time
+3. Portability.
+4. Cost efficiency.
+## VERSION 1.1 PROBLEM DEFINITION(Based on objective):
