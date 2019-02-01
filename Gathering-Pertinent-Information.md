@@ -39,14 +39,14 @@ sl.no|Electrical|Mechanical
  Arduino boards are able to read inputs.
  Arduino nano is a micro controller which work on the principal of arduino.
 
- ![](https://user-images.githubusercontent.com/46934964/51996960-d0bd1080-24db-11e9-8c11-3f6c7ebe90b7.jpg)
+ ![](https://user-images.githubusercontent.com/46934964/51996960-d0bd1080-24db-11e9-8c11-3f6c7ebe90b7.jpg)[1]
 
 
 2. **Colour sensor**:
 It's uses a rgb sensor to test colores. 
 It also has fast white led to light the object in front of it.
 
-![](https://user-images.githubusercontent.com/46934964/51997140-2db8c680-24dc-11e9-8df4-81af65630229.jpg)
+![](https://user-images.githubusercontent.com/46934964/51997140-2db8c680-24dc-11e9-8df4-81af65630229.jpg)[2]
 
 
 
@@ -54,14 +54,14 @@ It also has fast white led to light the object in front of it.
 Is a rotary activator or linear activator that allows for precise control of angular  or linear position , velocity & acceleration.
 It contains of a suitable motor coupled to a sensor for position feedback.
 
-![](https://user-images.githubusercontent.com/46934964/51997210-4fb24900-24dc-11e9-845a-dce474c476fb.jpg)
+![](https://user-images.githubusercontent.com/46934964/51997210-4fb24900-24dc-11e9-845a-dce474c476fb.jpg)[3]
 
 4. **Bread board**:-
 
 It is a construction base for prototyping of electronics. 
 This makes it easy to use for creating temporary prototypes and experimenting with circuit design.
 
-![](https://user-images.githubusercontent.com/46934964/51997181-41fcc380-24dc-11e9-8b37-284e08796630.jpg)
+![](https://user-images.githubusercontent.com/46934964/51997181-41fcc380-24dc-11e9-8b37-284e08796630.jpg)[4]
 
 
 5. **Dc motor**:-
@@ -69,19 +69,19 @@ This makes it easy to use for creating temporary prototypes and experimenting wi
 It is any class of rotary electrical angle that converts direct current into mechanical energy.
 It's work on  principal that when ever current carrying conducter is placed in a magnetic field it experience the mechanical force.
 
-![](https://user-images.githubusercontent.com/46934964/51997193-488b3b00-24dc-11e9-9e1d-a6f39ee8c889.jpeg)
+![](https://user-images.githubusercontent.com/46934964/51997193-488b3b00-24dc-11e9-9e1d-a6f39ee8c889.jpeg)[5]
 
 6. **Syth speaker**:-
 
 The synth speaker Bit amplifies your sonic explorations! It's a tiny speaker you can snap onto your circuit to translate electrical signals into audible sound.
 
-![](https://user-images.githubusercontent.com/46934964/51997239-5c36a180-24dc-11e9-817f-70681afd7ec8.png)
+![](https://user-images.githubusercontent.com/46934964/51997239-5c36a180-24dc-11e9-817f-70681afd7ec8.png)[6]
 
 7. **Battery**:
 
 It is a device in which chemical energy into electrical energy as source of power.
 
-![](https://user-images.githubusercontent.com/46934964/51997246-5e98fb80-24dc-11e9-9d2a-98107e739e8a.jpg)
+![](https://user-images.githubusercontent.com/46934964/51997246-5e98fb80-24dc-11e9-9d2a-98107e739e8a.jpg)[7]
 
 8. **Manipulator controller**:-
 
@@ -89,23 +89,31 @@ It is a type of actuator.
 It is a set of links connected by joints .
 It performs several tasks such as picking and placing objects.
 
-![](https://user-images.githubusercontent.com/46934964/51997226-5640c080-24dc-11e9-8816-65575d0da341.png)
+![](https://user-images.githubusercontent.com/46934964/51997226-5640c080-24dc-11e9-8816-65575d0da341.png)[8]
 
 9. **Actuators**- 
 
 It is responsible for Movement and controlling mechanical parts 
 Operated by a source of energy , typically electric current/hydraulic fluid pressure and converts that energy into motion.
 
-![](https://user-images.githubusercontent.com/46934964/51997210-4fb24900-24dc-11e9-845a-dce474c476fb.jpg)
+![](https://user-images.githubusercontent.com/46934964/51997210-4fb24900-24dc-11e9-845a-dce474c476fb.jpg)[9]
+
+## Images reference.
+* [1] https://en.m.wikipedia.org/wiki/Arduino
+* [2] https://cdn.shopify.com/s/files/1/1056/5998/products/color-sensor-2_5_1024x1024.jpg?v=1505249635
+* [3] https://potentiallabs.com/cart/servo-motor-5kg-india
+* [4] https://www.adafruit.com/product/64
+* [5] https://m.indiamart.com/proddetail.php?i=16865102788
+* [6]https://shop.littlebits.com/products/synth-speaker
+* [7] https://randomnerdtutorials.com/arduino-5-ways-to-power-up-your-arduino/
+* [8]http://www.zonnepanelen.wouterlood.com/arduino-bare-basics/4-arduino-and-160x128-tft-display-with-a-st7735s-controller/
+* [9]https://www.motiondynamics.com.au/1000n-50mm-stroke-5mm-sec-12v.html
 
 
 ## References
 * https://howtomechatronics.com/projects/arduino-color-sorter-project/
-* https://www.eeweb.com/featured-projects/arduino-color-sorter-project
-* https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
 * https://youtu.be/pEQDG7iNwKY
 * https://youtu.be/_55RwLG7kF0
-* https://www.instructables.com/howto/Sorting+machine/
 * https://www.instructables.com/howto/Sorting+machine/
 * https://youtu.be/DJilHknCstA
 * https://en.m.wikipedia.org/wiki/Color_sorter
