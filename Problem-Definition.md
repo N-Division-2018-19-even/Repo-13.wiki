@@ -1,4 +1,4 @@
-# PROBLEM DEFINATION
+# PROBLEM DEFINITION
 ##  Designers:-
 1) Venkatesh(1408)
 2) Shreyas(1470)
