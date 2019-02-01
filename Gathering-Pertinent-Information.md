@@ -64,14 +64,14 @@ This makes it easy to use for creating temporary prototypes and experimenting wi
 ![](https://user-images.githubusercontent.com/46934964/51997181-41fcc380-24dc-11e9-8b37-284e08796630.jpg)
 
 
-5.** Dc motor**:-
+5. **Dc motor**:-
 
 It is any class of rotary electrical angle that converts direct current into mechanical energy.
 It's work on  principal that when ever current carrying conducter is placed in a magnetic field it experience the mechanical force.
 
 ![](https://user-images.githubusercontent.com/46934964/51997193-488b3b00-24dc-11e9-9e1d-a6f39ee8c889.jpeg)
 
-6. **Syth speaker**:
+6. **Syth speaker**:-
 
 The synth speaker Bit amplifies your sonic explorations! It's a tiny speaker you can snap onto your circuit to translate electrical signals into audible sound.
 
