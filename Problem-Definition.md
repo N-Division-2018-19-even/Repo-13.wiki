@@ -9,20 +9,21 @@ Madhu Asundi
 
 Slno|Questions such as|answers|This question helps the designer to
 -|-|-|-
-1|How will the sorter be used for?|color sorting|Establish client's objectives
-2|What age group be machine should be targeted for?|From 6-80 years|Establish client's objectives
-3|Where all the device can be used?|Industries & shops|Establish client's objectives
+1|What is the criteria for sorting the marbles?|color|Establish client's objectives
+2|Is the machine safe to use for people of all age groups working the factory?|Yes,it should be|Establish client's objectives
+3|Where all the machine can be used?|Industries & shops|Establish client's objectives
 4|Should the machine be rugged in nature?|Yes| Establish client's objectives
 5|What should be the dimensions of the machine?|maximum of 20X20X20 cm|Identify constraints
 6|How much will the sorting machine cost?|should not cost more than Rs 4000/-|Identify constraints
-7|How many color must it sort at once?|3-4 colors|Identify constraints
+7|How many colors it should sort at once?|3-4 colors|Identify constraints
 8|What must be the weight of the machine?|Less than 5 kgs|Identify constraints
-9|Should machine be semi automatic or Fully automatic?|fully automatic|Identify constraints
+9|what should be the minimum size of the marbles?|2-3 cm in diameter|Identify constraints
 10|How many hours should the machine work for at a stretch?| 3 hours|Identify constraints
-11|How should the machine interact with the user?|Should be user friendly|Establish functions
-12|What should the machine display after the sorting process?|It Should display the count of marbles sorted|  Establish functions
-13|Where should be the sorted materials be collected from and stored in?|In a separate specified boxes|Establish functions
-14|Whether the user will get the notification when the sorting has completed?|Yes|Establish functions
+11|Should machine be semi automatic or Fully automatic?|semi automatic|Establish functions
+12|How should the machine interact with the user?|Should be user friendly|Establish functions
+13|Does the machine has to count the number of marbles sorted after segregation?|Yes,it has to count|  Establish functions
+14|Should the machine store the marbles after sorting process?|Yes,it has to store in separate specified boxes|Establish functions
+15|Whether the user will get the notification when the sorting has completed?|Yes|Establish functions
 
 # SOME OF THE OBSERVATIONS FROM THE LITERATURE SURVEY
 SL NO|OBSERVATION FROM SURVEY|REQUIREMENTS
