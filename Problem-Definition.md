@@ -34,10 +34,10 @@ SL NO|OBSERVATION FROM SURVEY|REQUIREMENTS
 5|Considering the interaction of the machine with the user|The machine should be completely automatic
 
 ## 1.1- OBJECTIVES:
-1. The machine should be portable.
-2. Machine must be affordable(less initial cost, low maintenance).
-3. Machine must be time efficient.
-4. Machine must be user friendly. 
+1. portability.
+2. Affordable(less initial cost, low maintenance).
+3. Time efficient.
+4. User friendly. 
 ## 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:
 Goals|Portability|Cost efficiency|User friendly|Time|Total
 -|-|-|-|-|-
