@@ -11,8 +11,10 @@ Slno|Questions such as|answers|This question helps the designer to
 -|-|-|-
 1|What is the criteria for sorting the marbles?|color|Establish client's objectives
 2|Is the machine safe to use for people of all age groups working the factory?|Yes,it should be|Establish client's objectives
-3|Where all the machine can be used?|Industries & shops|Establish client's objectives
+3|Can the machine be portable from one place to another?|yes|Establish client's objectives
 4|Should the machine be rugged in nature?|Yes| Establish client's objectives
+5|Will the machine be afforadable?|yes| Establish clients's objectives
+6|Would the machine consume a lot of time to complete the process?|no|Establish clients's objectives
 5|What should be the dimensions of the machine?|maximum of 20X20X20 cm|Identify constraints
 6|How much will the sorting machine cost?|should not cost more than Rs 4000/-|Identify constraints
 7|How many colors it should sort at once?|3-4 colors|Identify constraints
