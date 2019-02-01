@@ -112,7 +112,7 @@ Operated by a source of energy , typically electric current/hydraulic fluid pres
 * https://youtu.be/hPCc3_tRJQc
 * https://youtu.be/w8j7vk2K2L0
 ## Related images:
-1. **gain sorting machine**:-
+1. **grain sorting machine**:-
  ![th 6](https://user-images.githubusercontent.com/46948921/52049519-13322c00-2574-11e9-89eb-991e25924763.jpg)
 
 2.  **coin sorting machine**- ![th](https://user-images.githubusercontent.com/46948921/52049520-13cac280-2574-11e9-846e-c030e8d5caba.jpg)
