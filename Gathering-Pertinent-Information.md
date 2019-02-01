@@ -79,7 +79,7 @@ The synth speaker Bit amplifies your sonic explorations! It's a tiny speaker you
 
 7. **Battery**:
 
-It is a device in which chemical energy into electrical energy as source of power.
+It is a device in which chemical energy is converted into electrical energy as source of power.
 
 ![](https://user-images.githubusercontent.com/46934964/51997246-5e98fb80-24dc-11e9-9d2a-98107e739e8a.jpg)[7]
 
