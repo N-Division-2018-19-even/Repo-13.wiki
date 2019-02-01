@@ -15,7 +15,7 @@ Slno|Questions such as|answers|This question helps the designer to
 4|Should the machine be rugged in nature?|Yes| Establish client's objectives
 5|Will the machine be afforadable?|yes| Establish clients's objectives
 6|Would the machine consume a lot of time to complete the process?|no|Establish clients's objectives
-5|What should be the dimensions of the machine?|maximum of 20X20X20 cm|Identify constraints
+5|What should be the dimensions of the machine?|maximum of 40X40X40 cm|Identify constraints
 6|How much will the sorting machine cost?|should not cost more than Rs 4000/-|Identify constraints
 7|How many colors it should sort at once?|3-4 colors|Identify constraints
 8|What must be the weight of the machine?|Less than 5 kgs|Identify constraints
@@ -70,9 +70,12 @@ Design a user friendly sorting machine which is time efficient,portable,affordab
 Design a user friendly sorting machine which is time efficient,portable,affordable and also usable for people of all age groups working in a cargo warehouse of a factory or a shop.The maximum dimensions must be less than 20 x 20 x 20 cm, It should be able to sort marbles of diameter 2-3 cm and also sort at least 3 colors at once. The machine must weigh less than 5 kg and also the machine should work at least for 3 hours at a stretch. Cost of the machine should not exceed Rs 4000/- .     
 
 ## ESTABLISHING FUNCTIONS:
-1. Count of the no of marbles Sorted.
-2. Collection and storage of marbles. 
-3. Indication of the completion of the process with sound.
+1. Sort the objects based on their Color
+2. Count of the no of marbles Sorted.
+3. Collection and storage of marbles. 
+4. The machine should be made semi automatic.
+4. Indication of the completion of the process with sound.
+
 
 ## PROBLEM DEFINITION VERSION 1.3:
 Design a user friendly sorting machine which is usable for people of all age groups working in a factory or a shop. The maximum dimensions should not exceed 20 x 20 x 20 cm so that the machine can be Portable, The machine should be able to sort marbles of diameter of 2-3 cm.It should sort at least 3 colors at once and count of number of marbles sorted. The machine must be able to store different sized Marbles at proper given positions and also the machine must do the sorting process at least for 3 hours at a stretch and the process must be semi automated, Their should be an indication after the completion of the process with a beep sound. Weight of the machine should not exceed 5 kgs and the cost of the machine should be less than Rs 4000/-  
