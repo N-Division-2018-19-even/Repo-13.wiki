@@ -18,14 +18,14 @@ Slno|Questions such as|Answers|This question helps the designer to
 5|What should be the dimensions of the machine?|maximum of 40X40X40 cm| constraints
 6|How many colors it should sort at once?|3-4 colors| constraints
 7|How many shapes/structures it should sort at once?|2-3 shapes| constraints
-7|What must be the weight of the machine?|Less than 5 kgs| constraints
-8|what should be the minimum size of the Structures?|2-3 cm in diameter| constraints
-9|How many hours should the machine work for at a stretch?| 3 hours| constraints
-10|Should machine be semi automatic or Fully automatic?|semi automatic| functions
-11|How should the machine interact with the user?|Should be user friendly| functions
-12|Does the machine count the number of different structures sorted after segregation?|Yes,it will count|   functions
-13|Should the machine store the structures after sorting process?|Yes,it has to store in separate specified boxes| functions
-14|Whether the user will get the notification when the sorting has completed?|Yes|functions
+8|What must be the weight of the machine?|Less than 5 kgs| constraints
+9|what should be the minimum size of the Structures?|2-3 cm in diameter| constraints
+10|How many hours should the machine work for at a stretch?| 3 hours| constraints
+11|Should machine be semi automatic or Fully automatic?|semi automatic| functions
+12|How should the machine interact with the user?|Should be user friendly| functions
+13|Does the machine count the number of different structures sorted after segregation?|Yes,it will count|   functions
+14|Should the machine store the structures after sorting process?|Yes,it has to store in separate specified boxes| functions
+15|Whether the user will get the notification when the sorting has completed?|Yes|functions
 
 # SOME OF THE OBSERVATIONS FROM THE LITERATURE SURVEY
 SL NO|OBSERVATION FROM SURVEY|REQUIREMENTS
