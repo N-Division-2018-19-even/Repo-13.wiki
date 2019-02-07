@@ -18,5 +18,6 @@ Design a user friendly sorting machine which is time efficient,affordable,and al
 
 Use-case|Sub-functions list
 -|-
-Color sorting|receiving and storing object and sensing the color of the object,storing the object based on it's color
-Counting object|receiving,counting and storing
+Color sorting|receiving sensing the color and storing according to their color   
+Shape sorting|receiving ,sense shape  and storing according to their shapes
+Counting object|receiving,counting
