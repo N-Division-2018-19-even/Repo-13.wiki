@@ -14,7 +14,7 @@ Slno|Questions such as|Answers|This question helps the designer to
 3|Can the machine be portable from one place to another?|yes|objective
 4|Should the machine be rugged in nature?|Yes| objective
 5|does the machine should be easy to use?|yes|objective
-6|
+6|what should by the cost of the device?|within Rs 4000/-|constraints
 7|What should be the dimensions of the machine?|maximum of 40X40X40 cm| constraints
 8|How many colors it should sort at once?|3-4 colors| constraints
 9|How many shapes/structures it should sort at once?|2-3 shapes| constraints
