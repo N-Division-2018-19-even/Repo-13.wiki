@@ -13,8 +13,8 @@ Slno|Questions such as|Answers|This question helps the designer to
 2|Is the machine safe to use for people of all age groups working the factory?|Yes,it should be| objective
 3|Can the machine be portable from one place to another?|yes|objective
 4|Should the machine be rugged in nature?|Yes| objective
-5|Will the machine be affordable?|yes|objective
-6|Would the machine consume a lot of time to complete the process?|no|objective
+5|does the machine should be easy to use?|yes|objective
+6|
 7|What should be the dimensions of the machine?|maximum of 40X40X40 cm| constraints
 8|How many colors it should sort at once?|3-4 colors| constraints
 9|How many shapes/structures it should sort at once?|2-3 shapes| constraints
@@ -67,7 +67,7 @@ Design a user friendly sorting machine which is time efficient,portable,affordab
 
 
 ## PROBLEM DEFINITION VERSION 1.2:
-Design a user friendly sorting machine which is time efficient,portable,affordable and also usable for people of all age groups working in a cargo warehouse of a factory.The maximum dimensions must be less than 40 x 40 x 40 cm, It should be able to sort structures of diameter 2-3 cm and also sort at least 3 colors and shapes at once. The machine must weigh less than 5 kg and also the machine should work at least for 3 hours at a stretch.     
+Design a user friendly sorting machine which is time efficient,portable,affordable and also usable for people of all age groups working in a cargo warehouse of a factory.The maximum dimensions must be less than 40 x 40 x 40 cm, It should be able to sort structures of diameter 2-3 cm and also sort at least 3 colors and shapes at once. The machine must weigh less than 5 kg and also the machine should work at least for 3 hours at a stretch.The machine should not cost more than RS 4000/-    
 
 ## ESTABLISHING FUNCTIONS:
 1. Sort the objects based on their Color
@@ -78,5 +78,5 @@ Design a user friendly sorting machine which is time efficient,portable,affordab
 
 
 ## PROBLEM DEFINITION VERSION 1.3:
-Design a user friendly sorting machine which is usable for people of all age groups working in a warehouse. The maximum dimensions should not exceed 40 x 40 x 40 cm so that the machine can be Portable, The machine should be able to sort structure of diameter of 2-3 cm.It should sort at least 3 colors and shapes at once and count of number of structures sorted. The machine must be able to store different sized and shaped structures at proper given positions and also the machine must do the sorting process at least for 3 hours at a stretch and the process must be semi automated, Their should be an indication after the completion of the process with a beep sound. Weight of the machine should not exceed 5 kgs and also the machine has to be build in a affordable range of price.
+Design a user friendly sorting machine which is usable for people of all age groups working in a warehouse. The maximum dimensions should not exceed 40 x 40 x 40 cm so that the machine can be Portable, The machine should be able to sort structure of diameter of 2-3 cm.It should sort at least 3 colors and shapes at once and count of number of structures sorted. The machine must be able to store different sized and shaped structures at proper given positions and also the machine must do the sorting process at least for 3 hours at a stretch and the process must be semi automated, Their should be an indication after the completion of the process with a beep sound. Weight of the machine should not exceed 5 kgs and also the machine has to be build within Rs 4000/-
 
