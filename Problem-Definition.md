@@ -73,8 +73,7 @@ Design a user friendly sorting machine which is time efficient,portable,affordab
 1. Sort the objects based on their Color
 2. Count of the no of objects Sorted.
 3. Collection and storage of objects. 
-4. semi automatic working system.
-5. Indication of the completion of the process with sound.
+4. Indication of the completion of the process with sound.
 
 
 ## PROBLEM DEFINITION VERSION 1.3:
