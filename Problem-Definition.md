@@ -72,8 +72,10 @@ Design a user friendly sorting machine which is time efficient,portable,affordab
 ## ESTABLISHING FUNCTIONS:
 1. Sort the objects based on their Color and shape
 2. Count of the no of objects Sorted.
-3. Collection and storage of objects. 
-4. Indication of the completion of the process with sound.
+3. Coding and sensing.
+4. Collection of objects. 
+5. Storage of objects
+6. Indication of the completion of the process with sound.
 
 
 ## PROBLEM DEFINITION VERSION 1.3:
