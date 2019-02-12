@@ -4,26 +4,15 @@ Design a user friendly sorting machine which is usable for people of all age gro
 ## Black Box:
 ![capture2](https://user-images.githubusercontent.com/46948921/52560601-d3463100-2e1e-11e9-945e-2f984b9fc179.PNG)
 
-
-
 ## Main Functions
 
 1.Sorting
+
 2.Storage of objects
+
 3.Coding data and sensing 
+
 4.Counting And Indication
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 ## Task 2.3:Functional structure(Write detailed system sub function for each Use-case)
