@@ -12,6 +12,13 @@ Design a user friendly sorting machine which is usable for people of all age gro
 4. Counting And Indication
 
 
+Input|Output
+-|-
+Electrical Energy|Heat and Sound Energy
+Data Code|Notification
+Materials|Products
+
+
 ## Task 2.3:Functional structure(Write detailed system sub function for each Use-case)
 
 Use-case|Sub-functions list
