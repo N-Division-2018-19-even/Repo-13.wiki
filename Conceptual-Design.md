@@ -6,13 +6,10 @@ Design a user friendly sorting machine which is usable for people of all age gro
 
 ## Main Functions
 
-1.Sorting
-
-2.Storage of objects
-
-3.Coding data and sensing 
-
-4.Counting And Indication
+1. Sorting
+2. Storage of objects
+3. Coding data and sensing 
+4. Counting And Indication
 
 
 ## Task 2.3:Functional structure(Write detailed system sub function for each Use-case)
