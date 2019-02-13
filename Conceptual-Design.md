@@ -56,6 +56,10 @@ User interaction|System behavior
 -|Indication of process completion with beep sound
 Collect the Product|-
 
+## Functional Tree
+
+
+
 ## Glass Box:
 
 ![untitled](https://user-images.githubusercontent.com/46948921/52691181-06570480-2f86-11e9-9c9d-5fc29c8426d2.png)
@@ -68,6 +72,9 @@ Indication\notification|Beep sand|led light|digital message|system power off
 Count|manual counting|led display|digital message|beep sound count
 Sorting|
 Sensing|OEM sensor|RGB sensor|OSA sensor|OMRON 
+
+
+
 
 
 
