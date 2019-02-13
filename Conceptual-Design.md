@@ -57,7 +57,7 @@ User interaction|System behavior
 Collect the Product|-
 
 ## Functional Tree
-
+![](https://user-images.githubusercontent.com/46950973/52695730-453f8700-2f93-11e9-93a6-af7fc5241ff5.JPG)
 
 
 ## Glass Box:
