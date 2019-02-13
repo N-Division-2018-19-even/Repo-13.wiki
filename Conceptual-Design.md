@@ -18,6 +18,44 @@ Electrical Energy|Heat and Sound Energy
 Data Code|Notification
 Materials|Products
 
+
+## User Interaction and System behavior
+### Input Phase
+User interaction|System behavior
+-|-
+Switch the machine on|Check if the the object to be sorted is available
+-|Ask user to refill the objects Required for sorting process
+Refilling the machine with the Required objects|Accepting the Objects
+-|Sensing the Objects
+-|Validating the objects
+-|storing the objects in allocated spaces
+
+### Sensing and Coding
+User interaction|System behavior
+-|-
+Give the Command to Start the sorting process|Accepting the command
+-|Start Sorting process
+-|Sense And Accept the objects one after the other
+-|Sense the shape of objects
+-|sense the color of objects
+-|Sort and collect the Objects To allocated spaces based on size,shape and color
+-|Store Sorted objects
+
+### Counting
+
+User interaction|System behavior
+-|-
+-|Count the no of Objects sorted
+-|Display the no of Objects sorted
+Check for the Count|-
+
+### Notification Or indication
+
+User interaction|System behavior
+-|-
+-|Indication of process completion with beep sound
+Collect the Product|-
+
 ## Glass Box:
 
 ![untitled](https://user-images.githubusercontent.com/46948921/52691181-06570480-2f86-11e9-9c9d-5fc29c8426d2.png)
