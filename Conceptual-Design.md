@@ -24,6 +24,7 @@ Materials|Products
 
 ## Morphological chart:
 FUNCTION|solution 1|solution 2|solution 3|solution 4
+-|-|-|-|-
 Storage|Bowl|Box|Colored shelf|lanes   
 Indication\notification|Beep sand|led light|digital message|system power off
 Count|manual counting|led display|digital message|beep sound count
