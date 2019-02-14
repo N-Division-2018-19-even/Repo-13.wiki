@@ -1,9 +1,9 @@
 ## Prioritized and Identified objectives
 
-1.Safety
-1.User friendly
-3.Portability
-4.Cost
+1. Safety
+2. User friendly
+3. Portability
+4. Cost
 
 ## Weightage For the stated objectives
 
